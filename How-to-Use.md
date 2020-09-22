@@ -7,9 +7,9 @@ This program utilizes String inputs to get the solutions. It is necessary to pay
 When combined, you can understand the operations that return sets as a unique set.
 
 The operations that returns sets are:
-- Union
-- Subtraction
-- Intersection
+- `Union:......................... +`
+- `Subtraction:................... -`
+- `Intersection:.................. *`
 
 ### Example
 
@@ -27,8 +27,8 @@ SOLUTION: {1, 4, 3}
 You can compare if an Element belongs to a Set or a Combination of Sets. 
 
 The element operators are:
-- Belongs
-- Does Not Belong
+- `Belongs:....................... <`
+- `Does not belong:............... >`
 
 The only thing you should pay attention is that this comparison must follow the structure:
 
@@ -57,11 +57,11 @@ set (operation) set
 > Set can be a Combination of Sets
 
 The operations between sets two sets are: 
-- Subset 
-- Not Subset
-- Proper Subset
-- Not proper subset
-- Cartesian product
+- `Subset:........................ (`
+- `Not Subset:.................... )`
+- `Proper subset:................. [`
+- `Not proper subset:............. ]`
+- `Cartesian Product.............. x`
 
 ### Example
 
