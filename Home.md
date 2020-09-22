@@ -4,7 +4,7 @@ Algebra of Sets is an application developed for an assignment of a Discrete Math
 
 ## System Specifications
 
-These specifications was given from the teacher of the Discrete Mathematics class. It was originally written in portuguese. This is an open translation.
+>These specifications was given from the teacher of the Discrete Mathematics class. It was originally written in portuguese. This is an open translation.
 
 ### Build a system with the following characteristics:
 #### 1. Data entry read from a text file.
@@ -53,6 +53,6 @@ In other words, create functions or methods to implement them and reuse them ins
 For example, use `Belongs` or `Does not belong` to check `Subset`.
 
 #### 10. Whenever the operation is reversible, at the end of the execution of the operation, ask if the user wants to revert (find the original operands).
-If the user chooses ***yes***, revert (find the initial operands). 
-> **Important:** do not take the initial operands on some object or in the input data. Perform the reverse operation!
+If the user chooses ***yes***, revert (find the initial operands).  
+**Important:** do not take the initial operands on some object or in the input data. Perform the reverse operation!
 
