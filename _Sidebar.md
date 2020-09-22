@@ -1,5 +1,8 @@
 # {Algebra of Sets}
 * [Home][home]
+   * [Technologies][tech]
+        * [Language][lang]
+        * [IDE][ide]
 * [System Specifications][sys]
 * [Setup][set]
   * [File Structure][file]
@@ -24,6 +27,9 @@
     * [Powerset][pow]
 
 [home]: https://github.com/LBeghini/Algebra-of-Sets/wiki
+     [tech]: https://github.com/LBeghini/Algebra-of-Sets/wiki#technologies
+          [lang]: https://github.com/LBeghini/Algebra-of-Sets/wiki#language
+          [ide]: https://github.com/LBeghini/Algebra-of-Sets/wiki#ide
 
 [sys]: https://github.com/LBeghini/Algebra-of-Sets/wiki/System-Specifications
 
