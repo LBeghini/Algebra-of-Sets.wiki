@@ -27,7 +27,7 @@ b = 87
 - `Intersection`
 - `Cartesian product`
 - `Set of parts`
-- `Set difference`
+- `Subtrataction`
 
 ### 5. Observe the necessary and sufficient operands for each operation.
 If operands are missing, report an error. If left over, use the first ones in the input file and ignore the rest.
