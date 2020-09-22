@@ -1,9 +1,10 @@
 # {Algebra of Sets}
 * [Home][home]
-   * [Technologies][tech]
-        * [Language][lang]
-        * [IDE][ide]
-* [System Specifications][sys]
+   * [System Specifications][sys]
+
+* [Technologies][tech]
+  * [Language][lang]
+  * [IDE][ide]
 * [Setup][set]
   * [File Structure][file]
    * [Formatting `set.txt`][formt]
@@ -27,11 +28,11 @@
     * [Powerset][pow]
 
 [home]: https://github.com/LBeghini/Algebra-of-Sets/wiki
-     [tech]: https://github.com/LBeghini/Algebra-of-Sets/wiki#technologies
-          [lang]: https://github.com/LBeghini/Algebra-of-Sets/wiki#language
-          [ide]: https://github.com/LBeghini/Algebra-of-Sets/wiki#ide
+    [sys]: https://github.com/LBeghini/Algebra-of-Sets/wiki#system-specifications
 
-[sys]: https://github.com/LBeghini/Algebra-of-Sets/wiki/System-Specifications
+[tech]: https://github.com/LBeghini/Algebra-of-Sets/wiki/Technologies
+    [lang]: https://github.com/LBeghini/Algebra-of-Sets/wiki/Technologies#language
+    [ide]: https://github.com/LBeghini/Algebra-of-Sets/wiki/Technologies#ide
 
 [set]: https://github.com/LBeghini/Algebra-of-Sets/wiki/Setup
     [file]: https://github.com/LBeghini/Algebra-of-Sets/wiki/Setup#file-structure
