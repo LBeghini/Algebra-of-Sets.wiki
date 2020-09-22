@@ -19,10 +19,10 @@ b = 87
 ### 4. A menu that displays and checks or calculates the following operations:
 - `Belongs`
 - `Does not belong`
-- `Contained or equal`
-- `Not contained or equal`
-- `Contained properly`
-- `Not properly contained`
+- `Subset`
+- `Not subset`
+- `Proper subset`
+- `Not proper subset`
 - `Union`
 - `Intersection`
 - `Cartesian product`
@@ -44,7 +44,7 @@ If operands are missing, report an error. If left over, use the first ones in th
 
 ### 9. The menu options are elementary operations. **Whenever possible**, use them in more complex computations.  
 In other words, create functions or methods to implement them and reuse them instead of repeating code snippets or reasoning elsewhere in the system.  
-For example, use `Belongs` or `Does not belong` to check `Contained`.
+For example, use `Belongs` or `Does not belong` to check `Subset`.
 
 ### 10. Whenever the operation is reversible, at the end of the execution of the operation, ask if the user wants to revert (find the original operands).
 If the user chooses ***yes***, revert (find the initial operands). 
