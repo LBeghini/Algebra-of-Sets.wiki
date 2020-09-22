@@ -1,7 +1,6 @@
 # {Algebra of Sets}
 * [Home][home]
    * [System Specifications][sys]
-
 * [Technologies][tech]
   * [Language][lang]
   * [IDE][ide]
