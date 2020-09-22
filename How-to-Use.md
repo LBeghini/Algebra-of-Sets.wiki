@@ -249,12 +249,12 @@ The Cartesian Product (`x`) of two sets A and B, is the set of all ordered pairs
 
 ### Example
 
-Given Sets `A = {1, 3, 5, 7}` and `B = {1, 2, 4, 6, 7}`, then
+Given Sets `A = {1, 3, 5}` and `B = {5, 6}`, then
 ```
 -----------------------------------------------
 OPERATION STRING: A x B
 -----------------------------------------------
-SOLUTION: {<1,1>, <1,2>, <1,4>, <1,6>, <1,7>, <3,1>, <3,2>, <3,4>, <3,6>, <3,7>, <5,1>, <5,2>, <5,4>, <5,6>, <5,7>, <7,1>, <7,2>, <7,4>, <7,6>, <7,7>}
+SOLUTION: {<1,5>, <1,6>, <3,5>, <3,6>, <5,5>, <5,6>}
 -----------------------------------------------
 ```
 It is a reversive operation, which means that you can redefine the sets that originated this result.
