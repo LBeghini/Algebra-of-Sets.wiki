@@ -74,7 +74,7 @@ SOLUTION: true
 -----------------------------------------------
 ```
 
-## Powerset
+## Powerset Operations
 
 Inside the powerset brackets, a Set or Combination of Sets can be included.
 
