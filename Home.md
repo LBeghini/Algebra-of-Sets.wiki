@@ -21,7 +21,7 @@ A = {1, 87, 4, −1, 43}
 ```
 b = 87
 ```  
-> Elements are always integers.
+Elements are always integers.
 #### 4. A menu that displays and checks or calculates the following operations:
 - `Belongs`
 - `Does not belong`
