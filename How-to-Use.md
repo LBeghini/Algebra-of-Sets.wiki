@@ -7,9 +7,11 @@ This program utilizes String inputs to get the solutions. It is necessary to pay
 When combined, you can understand the operations that return sets as a unique set.
 
 The operations that returns sets are:
-- `Union:......................... +`
-- `Subtraction:................... -`
-- `Intersection:.................. *`
+|    OPERATION      |   OPERATOR  |
+| :------------     | :---------: |
+| Union             |      +      |
+| Subtraction       |      -      |
+| Intersection      |      *      |
 
 ### Example
 
@@ -27,8 +29,10 @@ SOLUTION: {1, 4, 3}
 You can compare if an Element belongs to a Set or a Combination of Sets. 
 
 The element operators are:
-- `Belongs:....................... <`
-- `Does not belong:............... >`
+|    OPERATION      |   OPERATOR  |
+| :------------     | :---------: |
+| Belongs           |      <      |
+| Does not belong   |      >      |
 
 The only thing you should pay attention is that this comparison must follow the structure:
 
@@ -57,11 +61,14 @@ set (operation) set
 > Set can be a Combination of Sets
 
 The operations between sets two sets are: 
-- `Subset:........................ (`
-- `Not Subset:.................... )`
-- `Proper subset:................. [`
-- `Not proper subset:............. ]`
-- `Cartesian Product.............. x`
+|    OPERATION      |   OPERATOR  |
+| :------------     | :---------: |
+| Subset            |      (      |
+| Not Subset        |      )      |
+| Proper subset     |      [      |
+| Not proper subset |      ]      |
+| Cartesian Product |      x      |
+
 
 ### Example
 
@@ -96,17 +103,19 @@ SOLUTION: {{ }, {2}}
 When the program starts, it show the Sets and Elements founded in the file ```set.txt```.  
 With these, you can choose one of the following operations, that are represented by a special characther:  
 
-- `Union:......................... +`
-- `Subtraction:................... -`
-- `Intersection:.................. *`
-- `Belongs:....................... <`
-- `Does not belong:............... >`
-- `Subset:........................ (`
-- `Not Subset:.................... )`
-- `Proper subset:................. [`
-- `Not proper subset:............. ]`
-- `Cartesian Product.............. x`
-- `Powerset:...................... P()`  
+|    OPERATION      |   OPERATOR  |
+| :------------     | :---------: |
+| Union             |      +      |
+| Subtraction       |      -      |
+| Intersection      |      *      |
+| Belongs           |      <      |
+| Does not belong   |      >      |
+| Subset            |      (      |
+| Not Subset        |      )      |
+| Proper subset     |      [      |
+| Not proper subset |      ]      |
+| Cartesian Product |      x      |
+| Powerset          |      P()    |
 
 > It's important to pay attention to the *syntax* of each operation.
 
