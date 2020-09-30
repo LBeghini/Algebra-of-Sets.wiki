@@ -1,6 +1,6 @@
 ## File Structure
 
-As the [System Specification](https://github.com/LBeghini/Algebra-of-Sets/wiki/System-Specifications) says, the program needs to read from a external file. When the program starts, it will search for a file called ```set.txt```, that have to be with the executable code, or in the folder before. The file structure should be one of these that follows:
+As the [System Specification](https://github.com/LBeghini/Algebra-of-Sets/wiki/System-Specifications) says, the program needs to read from a external file. The program will search for a file called ```set.txt```, that have to be with the executable code, or in the folder before. The file structure should be one of these that follows:
 
 ```
 project
